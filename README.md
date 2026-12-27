@@ -32,7 +32,7 @@ Terraform molecule that composes a CloudWatch metric alarm with an SNS topic and
 
 ```hcl
 module "lambda_errors_alarm" {
-  source = "git::https://github.com/PlatformStackPulse/tf-molecule-cloudwatch-alarm-sns-aws.git?ref=v1.0.0"
+  source = "git::https://github.com/PlatformStackPulse/tf-molecule-cloudwatch-alarm-sns-aws.git?ref=v1.0.1"
 
   namespace   = "psp"
   environment = "prod"
@@ -66,10 +66,10 @@ No providers.
 
 | Name | Source | Version |
 |------|--------|---------|
-| <a name="module_alarm"></a> [alarm](#module\_alarm) | git::https://github.com/PlatformStackPulse/tf-atom-cloudwatch-metric-alarm-aws.git | 99d397f88e216658b461263a751dd12fcc97ef5c |
-| <a name="module_subscriptions"></a> [subscriptions](#module\_subscriptions) | git::https://github.com/PlatformStackPulse/tf-atom-sns-topic-subscription-aws.git | 7a83cfcf5c70e8826cda3c1dd6e97ce1c7bc4c63 |
+| <a name="module_alarm"></a> [alarm](#module\_alarm) | git::https://github.com/PlatformStackPulse/tf-atom-cloudwatch-metric-alarm-aws.git | v1.1.0 |
+| <a name="module_subscriptions"></a> [subscriptions](#module\_subscriptions) | git::https://github.com/PlatformStackPulse/tf-atom-sns-topic-subscription-aws.git | v1.1.0 |
 | <a name="module_this"></a> [this](#module\_this) | git::https://github.com/PlatformStackPulse/tf-label.git | v1.0.0 |
-| <a name="module_topic"></a> [topic](#module\_topic) | git::https://github.com/PlatformStackPulse/tf-atom-sns-topic-aws.git | 69c0da3e590cb2771ed79fede69948b2b83b6cfa |
+| <a name="module_topic"></a> [topic](#module\_topic) | git::https://github.com/PlatformStackPulse/tf-atom-sns-topic-aws.git | v1.1.0 |
 
 ### Resources
 
