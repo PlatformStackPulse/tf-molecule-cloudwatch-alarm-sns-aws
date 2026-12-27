@@ -6,7 +6,7 @@
 
 # --- SNS Topic for alarm notifications ---
 module "topic" {
-  source = "git::https://github.com/PlatformStackPulse/tf-atom-sns-topic-aws.git?ref=69c0da3e590cb2771ed79fede69948b2b83b6cfa"
+  source = "git::https://github.com/PlatformStackPulse/tf-atom-sns-topic-aws.git?ref=v1.1.0"
 
   context           = module.this.context
   kms_master_key_id = var.sns_kms_key_id
@@ -14,7 +14,7 @@ module "topic" {
 
 # --- SNS Subscriptions ---
 module "subscriptions" {
-  source   = "git::https://github.com/PlatformStackPulse/tf-atom-sns-topic-subscription-aws.git?ref=7a83cfcf5c70e8826cda3c1dd6e97ce1c7bc4c63"
+  source   = "git::https://github.com/PlatformStackPulse/tf-atom-sns-topic-subscription-aws.git?ref=v1.1.0"
   for_each = { for idx, sub in var.subscriptions : idx => sub }
 
   context   = module.this.context
@@ -27,7 +27,7 @@ module "subscriptions" {
 
 # --- CloudWatch Metric Alarm ---
 module "alarm" {
-  source = "git::https://github.com/PlatformStackPulse/tf-atom-cloudwatch-metric-alarm-aws.git?ref=99d397f88e216658b461263a751dd12fcc97ef5c"
+  source = "git::https://github.com/PlatformStackPulse/tf-atom-cloudwatch-metric-alarm-aws.git?ref=v1.1.0"
 
   context             = module.this.context
   alarm_description   = var.alarm_description
